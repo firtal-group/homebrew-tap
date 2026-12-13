@@ -1,28 +1,28 @@
 class Multica < Formula
   desc "Multica CLI — local agent runtime with interactive terminal (Firtal build)"
   homepage "https://github.com/firtal-group/firtal-cerebro"
-  version "1.125.0"
+  version "1.126.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/firtal-group/homebrew-tap/releases/download/v1.125.0/multica-cli-1.125.0-darwin-arm64.tar.gz"
-      sha256 "3a44ace08d2cc7c12872646be262d86aac4e1fa7e759604cb2d4f60575c2fa6d"
+      url "https://github.com/firtal-group/homebrew-tap/releases/download/v1.126.0/multica-cli-1.126.0-darwin-arm64.tar.gz"
+      sha256 "5bcc67aea46d373b379c9e9bf2a1448064ac3dfd9c5ec86043a32f93d1b538f7"
     end
     on_intel do
-      url "https://github.com/firtal-group/homebrew-tap/releases/download/v1.125.0/multica-cli-1.125.0-darwin-amd64.tar.gz"
-      sha256 "914805ea3afc5f0f05a20f7ee0223aeffda0b1dc1db062ba264201b4e7567ee8"
+      url "https://github.com/firtal-group/homebrew-tap/releases/download/v1.126.0/multica-cli-1.126.0-darwin-amd64.tar.gz"
+      sha256 "50a9fa53c4d8721657a17b90dab976d18dfebe28f2406a66b82f81160ea956b2"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/firtal-group/homebrew-tap/releases/download/v1.125.0/multica-cli-1.125.0-linux-amd64.tar.gz"
-      sha256 "b40ea08bd3f0f6a262537f098be13dd730adcaf57de36d6eb35f0a1146dcc17b"
+      url "https://github.com/firtal-group/homebrew-tap/releases/download/v1.126.0/multica-cli-1.126.0-linux-amd64.tar.gz"
+      sha256 "09bc5472c16a6e3ea8399ed98ec51aa968970d02bc2787595e5e00c731cb958d"
     end
     on_arm do
-      url "https://github.com/firtal-group/homebrew-tap/releases/download/v1.125.0/multica-cli-1.125.0-linux-arm64.tar.gz"
-      sha256 "b9471b12fa0d215b2115b9dba2beb5261527295bdd029b85872d4a7cf0e33a3d"
+      url "https://github.com/firtal-group/homebrew-tap/releases/download/v1.126.0/multica-cli-1.126.0-linux-arm64.tar.gz"
+      sha256 "e42714bd6ac057643feb72a5a0ecfc56f2cb6bfba906be0d0cbfe6058a36a0cc"
     end
   end
 
